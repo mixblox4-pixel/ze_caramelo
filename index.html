@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mira Externa do Zé Caramelo 🐶🎯 | MTA e Todos os Jogos — Download Grátis</title>
+<meta name="description" content="Mira externa do Zé Caramelo: abriu, a mira já aparece no centro da tela. Sem apertar botão nenhum! Serve para todos os jogos de PC em modo janela.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐶</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="bg-orbs" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <span class="grid-floor"></span>
+</div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#inicio" class="logo">
+      <img class="dog-logo" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=400&auto=format&fit=crop" alt="Zé Caramelo, o cachorro sorrindo, logo da mira externa">
+      <span class="logo-text">MIRA EXTERNA<small>DO ZÉ CARAMELO 🐶</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Início</a>
+      <a href="#vantagens">Vantagens</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#teste">Testar Aqui</a>
+      <a href="#modo-janela">Modo Janela ⚠️</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-download btn-small download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ BAIXAR GRÁTIS</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <canvas id="particles"></canvas>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="badge">🐶 100% GRÁTIS &nbsp;•&nbsp; 🚫 SEM APERTAR BOTÃO &nbsp;•&nbsp; 🎮 TODOS OS JOGOS</span>
+        <h1>MIRA EXTERNA<br>DO <span class="gradient-text">ZÉ CARAMELO</span> 🎯</h1>
+        <p class="hero-sub">Abriu o programa, <strong>a mira já aparece no centro da tela</strong>. Não precisa apertar botão direto, nem tecla, nem nada — é só abrir e jogar! 🐶🔥</p>
+
+        <div class="hero-buttons">
+          <a class="btn btn-huge download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">
+            <span class="btn-shine"></span>
+            ⬇ &nbsp;BAIXAR MIRA GRÁTIS
+          </a>
+          <a class="btn btn-ghost" href="#teste">🎯 Testar a mira aqui</a>
+        </div>
+
+        <div class="window-pill">🪟⚠️ IMPORTANTE: o jogo tem que estar em <strong>MODO JANELA</strong> pra mira aparecer por cima!</div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>0</strong>
+            <small>Botões pra apertar</small>
+          </div>
+          <div class="stat">
+            <strong><span class="counter" data-count="100" data-suffix="%">0</span></strong>
+            <small>Jogos compatíveis*</small>
+          </div>
+          <div class="stat">
+            <strong><span class="counter" data-count="30" data-suffix="s">0</span></strong>
+            <small>Pra ativar</small>
+          </div>
+          <div class="stat">
+            <strong>🎯 24/7</strong>
+            <small>Mira no centro</small>
+          </div>
+        </div>
+        <small class="tiny-note">*Todos os jogos de PC em modo janela. 🪟</small>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-ring"></div>
+
+        <div class="hero-card-main aim-card tilt" data-tilt id="heroAimCard" title="Clique para sentir o recuo 😄">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1400&auto=format&fit=crop" alt="Jogando com a mira externa do Zé Caramelo no centro da tela">
+          <div class="crosshair big" aria-hidden="true">
+            <span class="ch-dot"></span>
+            <span class="ch ch-t"></span><span class="ch ch-b"></span>
+            <span class="ch ch-l"></span><span class="ch ch-r"></span>
+          </div>
+          <div class="hitmarker" aria-hidden="true">✕</div>
+          <div class="hero-card-overlay">
+            <span><span class="live-dot"></span>MICRO? NÃO. MIRA EXTERNA AO VIVO 😂</span>
+            <strong>MTA no centro perfeito 🎯 clique aqui!</strong>
+          </div>
+        </div>
+
+        <div class="dog-mascot">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=600&auto=format&fit=crop" alt="Zé Caramelo sorrindo, mascote da mira externa">
+          <span>ZÉ CARAMELO APROVA! 🐶💛</span>
+        </div>
+
+        <div class="float-card float-1">
+          <span class="float-icon">🚫</span>
+          <div><strong>Zero botão</strong><small>Abriu, já tá mirando</small></div>
+        </div>
+        <div class="float-card float-2">
+          <span class="float-icon">🎯</span>
+          <div><strong>Centro perfeito</strong><small>Sempre no meio da tela</small></div>
+        </div>
+        <div class="float-card float-3">
+          <span class="float-icon">🪟</span>
+          <div><strong>Modo janela</strong><small>Obrigatório no jogo</small></div>
+        </div>
+      </div>
+    </div>
+    <a href="#vantagens" class="scroll-down" aria-label="Rolar para baixo">⌄</a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>🎯 MIRA EXTERNA</span><span>🐶 ZÉ CARAMELO</span><span>🚫 SEM APERTAR BOTÃO</span><span>🎮 TODOS OS JOGOS</span><span>🪟 MODO JANELA</span><span>⚡ MTA</span>
+      <span>🎯 MIRA EXTERNA</span><span>🐶 ZÉ CARAMELO</span><span>🚫 SEM APERTAR BOTÃO</span><span>🎮 TODOS OS JOGOS</span><span>🪟 MODO JANELA</span><span>⚡ MTA</span>
+    </div>
+  </div>
+
+  <!-- VANTAGENS -->
+  <section class="section" id="vantagens">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">💎 POR QUE O ZÉ É FODA?</span>
+        <h2>Simples igual <span class="gradient-text">caramelo de cachorro</span> 🐶</h2>
+        <p>Nada de apertar botão toda hora, nada de menu complicada. A mira externa fica por cima da tela, no centro, esperando você jogar.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-red">🚫</div>
+          <h3>Não aperta botão direto</h3>
+          <p>Você <strong>não precisa apertar botão nenhum</strong> pra mira aparecer. Abriu o programa, a mira já está lá no centro. Só jogar!</p>
+          <span class="card-chip">ZERO TECLA • ZERO BOTÃO</span>
+        </article>
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-amber">🎯</div>
+          <h3>Sempre no centro da tela</h3>
+          <p>A mira externa fica fixinha no meio da tela, por cima do jogo — igualzinho a uma mira de verdade, sem você procurar onde ela foi parar.</p>
+          <span class="card-chip">CENTRO PERFEITO</span>
+        </article>
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-cyan">🎮</div>
+          <h3>Serve pra TODOS os jogos</h3>
+          <p>MTA, GTA, Roblox, CS2, Fortnite, Minecraft e qualquer outro jogo de PC... desde que esteja em <strong>modo janela</strong> 🪟</p>
+          <span class="card-chip">QUALQUER JOGO DE PC</span>
+        </article>
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-orange">🪟</div>
+          <h3>Por cima do jogo</h3>
+          <p>Como é externa, ela flutua por cima da janela do jogo. Por isso o jogo precisa estar em <strong>modo janela</strong> — em tela cheia exclusiva ela não aparece.</p>
+          <span class="card-chip">OVERLAY POR CIMA</span>
+        </article>
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-green">👁️</div>
+          <h3>Você continua mirando normal</h3>
+          <p>É só a mira visual sobreposta no centro. Quem mira é você, com o mouse — como sempre foi. Simples e honesto.</p>
+          <span class="card-chip">MIRA VISUAL EXTERNA</span>
+        </article>
+        <article class="benefit-card reveal tilt" data-tilt>
+          <div class="benefit-icon icon-pink">🐶</div>
+          <h3>Leve, grátis e do Zé</h3>
+          <p>Download em .ZIP pelo MediaFire, abre rapidinho e o caramelo mais amado do Brasil aprova cada pixel 🎯💛</p>
+          <span class="card-chip">100% GRÁTIS</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOGOS -->
+  <section class="section section-alt" id="jogos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">🎮 COMPATÍVEL COM</span>
+        <h2>Serve pra <span class="gradient-text">todos os jogos</span> 🕹️</h2>
+        <p>Mudou de jogo, a mira continua lá. O único requisito: deixar o jogo em <strong>modo janela</strong>.</p>
+      </div>
+
+      <div class="games-grid">
+        <article class="game-card reveal">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop" alt="Cidade neon estilo GTA San Andreas para jogar MTA" loading="lazy">
+          <div class="crosshair small" aria-hidden="true"><span class="ch-dot"></span><span class="ch ch-t"></span><span class="ch ch-b"></span><span class="ch ch-l"></span><span class="ch ch-r"></span></div>
+          <div class="game-overlay">
+            <span class="game-badge">🎯 MTA &amp; GTA SA</span>
+            <h3>MTA — San Andreas</h3>
+            <p>A mira externa do Zé no centro do seu RP, drift e cidade cheia.</p>
+            <a class="btn btn-download download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ Baixar pro MTA</a>
+          </div>
+        </article>
+
+        <article class="game-card reveal">
+          <img src="https://images.unsplash.com/photo-1552820728-b15a04d3a78e?q=80&w=1200&auto=format&fit=crop" alt="Setup gamer RGB para jogar Roblox e outros jogos" loading="lazy">
+          <div class="crosshair small" aria-hidden="true"><span class="ch-dot"></span><span class="ch ch-t"></span><span class="ch ch-b"></span><span class="ch ch-l"></span><span class="ch ch-r"></span></div>
+          <div class="game-overlay">
+            <span class="game-badge badge-pink">🎯 ROBLOX &amp; MAIS</span>
+            <h3>Roblox e outros</h3>
+            <p>Trocou de jogo? A mira do Zé continua firme no centro da tela.</p>
+            <a class="btn btn-download download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ Baixar pra jogar</a>
+          </div>
+        </article>
+
+        <article class="game-card reveal">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?q=80&w=1200&auto=format&fit=crop" alt="Jogando qualquer jogo de PC com mira externa no centro" loading="lazy">
+          <div class="crosshair small" aria-hidden="true"><span class="ch-dot"></span><span class="ch ch-t"></span><span class="ch ch-b"></span><span class="ch ch-l"></span><span class="ch ch-r"></span></div>
+          <div class="game-overlay">
+            <span class="game-badge badge-green">🎯 QUALQUER JOGO PC</span>
+            <h3>FPS, corrida, aventura...</h3>
+            <p>Se roda no PC em modo janela, a mira externa do Zé serve. 🐶</p>
+            <a class="btn btn-download download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ Baixar agora</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTE INTERATIVO -->
+  <section class="section" id="teste">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">🎯 TESTE AQUI AGORA</span>
+        <h2>Mexe o mouse: a mira <span class="gradient-text">não sai do centro</span></h2>
+        <p>É assim que a mira externa funciona no jogo: o mundo se mexe, ela fica fixinha no meio. Liga e desliga pra sentir a diferença — e clica pra dar um recuo 😄</p>
+      </div>
+
+      <div class="demo-wrap reveal">
+        <div class="demo-box" id="demoBox">
+          <img id="demoImg" src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=1600&auto=format&fit=crop" alt="Tela de jogo de teste com mira externa do Zé Caramelo no centro">
+          <div class="crosshair big" id="demoCross" aria-hidden="true">
+            <span class="ch-dot"></span>
+            <span class="ch ch-t"></span><span class="ch ch-b"></span>
+            <span class="ch ch-l"></span><span class="ch ch-r"></span>
+          </div>
+          <div class="hitmarker" id="demoHit" aria-hidden="true">✕</div>
+          <span class="demo-status" id="demoStatus">🎯 MIRA DO ZÉ: LIGADA</span>
+          <span class="demo-hint">👆 mexe o mouse aqui dentro • clica pra atirar</span>
+        </div>
+        <button class="btn btn-ghost demo-toggle" id="demoToggle" type="button">🔴 Desligar a mira</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODO JANELA -->
+  <section class="section section-alt" id="modo-janela">
+    <div class="container window-grid">
+      <div class="reveal">
+        <span class="section-tag tag-warning">⚠️ REQUISITO OBRIGATÓRIO</span>
+        <h2 class="perf-title">O jogo TEM que estar em <span class="gradient-text">MODO JANELA</span> 🪟</h2>
+        <p class="muted">A mira é <strong>externa</strong>: ela fica por cima da janela do jogo. Se o jogo estiver em <strong>tela cheia exclusiva</strong>, a mira fica escondida atrás e você não vê nada. Em modo janela, ela aparece perfeita por cima. 🎯</p>
+
+        <ol class="window-steps">
+          <li><strong>Abra as configurações de vídeo/gráficos</strong> do seu jogo (no MTA: Configurações → Gráficos/Video).</li>
+          <li><strong>Modo de exibição / Display Mode:</strong> escolha <mark>Janela (Windowed)</mark> 🪟 — nunca “Tela cheia exclusiva”.</li>
+          <li><strong>Resolução:</strong> use a resolução da sua tela (ex: 1920×1080) e clique em <strong>Aplicar</strong>.</li>
+          <li><strong>Abra a mira externa do Zé</strong> 🐶 e depois o jogo — ela já estará no centro, sem apertar botão nenhum.</li>
+        </ol>
+
+        <div class="window-tip">💡 <strong>Dica:</strong> em muitos jogos, <kbd>Alt</kbd> + <kbd>Enter</kbd> alterna entre janela e tela cheia. Se a mira sumiu, é quase certeza que o jogo saiu do modo janela!</div>
+
+        <a class="btn btn-download download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">🐶 BAIXAR A MIRA DO ZÉ</a>
+      </div>
+
+      <div class="settings-mock reveal" aria-hidden="true">
+        <div class="mock-head">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <strong>⚙️ Configurações de Vídeo — seu jogo</strong>
+        </div>
+        <div class="mock-row">
+          <span>Modo de exibição</span>
+          <span class="mock-options">
+            <em class="opt selected">🪟 Janela ✓</em>
+            <em class="opt forbidden">⛶ Tela cheia ✕</em>
+          </span>
+        </div>
+        <div class="mock-row">
+          <span>Resolução</span>
+          <em class="opt selected">1920 × 1080 (sua tela)</em>
+        </div>
+        <div class="mock-row">
+          <span>Mira externa do Zé 🐶</span>
+          <em class="opt selected">🎯 APARECENDO POR CIMA ✓</em>
+        </div>
+        <div class="mock-apply">APLICAR ✓</div>
+        <p class="mock-caption">Assim = mira visível 🎯 &nbsp;|&nbsp; Tela cheia exclusiva = mira escondida ❌</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO USAR -->
+  <section class="section" id="como-usar">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">🛠️ EM 30 SEGUNDOS</span>
+        <h2>Como usar a mira <span class="gradient-text">do Zé Caramelo</span></h2>
+        <p>Zero botão apertado, zero complicação. O cachorro fez o trabalho por você 🐶</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-number">1</span>
+          <div class="step-icon">⬇️</div>
+          <h3>Baixe o .ZIP</h3>
+          <p>Clique em Baixar e pegue <strong>mira externa mta.zip</strong> pelo MediaFire.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-number">2</span>
+          <div class="step-icon">📦</div>
+          <h3>Extraia e abra</h3>
+          <p>Extraia o ZIP e abra o programa da mira. <strong>Só abrir, nada de apertar.</strong></p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-number step-warning">3</span>
+          <div class="step-icon">🪟</div>
+          <h3>Jogo em MODO JANELA</h3>
+          <p>Coloque o jogo em <strong>janela</strong> nas configurações de vídeo. Essencial! ⚠️</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-number">4</span>
+          <div class="step-icon">🎯</div>
+          <h3>Só jogar!</h3>
+          <p>A mira já está no centro, por cima do jogo. <strong>Sem apertar botão direto.</strong> 🎮</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD CTA -->
+  <section class="section" id="download">
+    <div class="container">
+      <div class="download-card reveal">
+        <img class="download-bg" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1800&auto=format&fit=crop" alt="" aria-hidden="true">
+        <div class="download-content">
+          <img class="dog-logo dog-logo-big" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=600&auto=format&fit=crop" alt="Zé Caramelo sorrindo, mascote da mira externa">
+          <span class="badge badge-light">🐶 DO ZÉ CARAMELO • DOWNLOAD DIRETO MEDIAFIRE</span>
+          <h2>ABRIU, MIROU,<br><span class="gradient-text">JOGOU!</span> 🎯</h2>
+          <p>Baixe agora a <strong>Mira Externa do Zé Caramelo</strong> para MTA e todos os jogos de PC. Sem apertar botão direto — e lembre-se: <strong>jogo em modo janela</strong> 🪟</p>
+
+          <a class="btn btn-huge btn-glow download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">
+            <span class="btn-shine"></span>
+            ⬇ &nbsp;BAIXAR MIRA DO ZÉ GRÁTIS
+          </a>
+
+          <ul class="check-list">
+            <li>✅ Sem apertar botão</li>
+            <li>✅ Todos os jogos de PC</li>
+            <li>✅ MTA incluso 🎯</li>
+            <li>🪟 Exige modo janela</li>
+            <li>✅ .ZIP grátis</li>
+          </ul>
+          <small class="download-note">Ao clicar, você será levado ao MediaFire para baixar <strong>“mira externa mta.zip”</strong>. Não esquece de colocar o jogo em <strong>modo janela</strong>! 🪟</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <span class="section-tag">❓ DÚVIDAS DO ZÉ</span>
+        <h2>Perguntas <span class="gradient-text">frequentes</span> 🐶</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q">Preciso apertar algum botão pra mira aparecer? <span>+</span></button>
+          <div class="faq-a"><p>Não! 🚫 Esse é o ponto: você <strong>não precisa apertar botão direto nenhum</strong>. Abriu a mira externa, ela já fica sobreposta no centro da tela. É só abrir o jogo e jogar.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Serve pra quais jogos? <span>+</span></button>
+          <div class="faq-a"><p>Pra <strong>todos os jogos de PC</strong>: MTA, GTA San Andreas, Roblox, jogos de tiro, corrida, aventura e o que mais você jogar — desde que estejam em <strong>modo janela</strong> 🪟</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Por que o jogo tem que estar em modo janela? <span>+</span></button>
+          <div class="faq-a"><p>Porque a mira é <strong>externa</strong>: ela aparece por cima da janela do jogo. Em tela cheia exclusiva, o jogo cobre tudo e a mira fica escondida atrás. Em modo janela, ela fica visível por cima 🎯</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">A mira não está aparecendo, e agora? <span>+</span></button>
+          <div class="faq-a"><p>Confira nesta ordem: 1) jogo em <strong>modo janela</strong> (não tela cheia); 2) resolução igual à da sua tela; 3) abra a mira externa do Zé <strong>depois</strong> de abrir o jogo também. Em muitos jogos <kbd>Alt</kbd>+<kbd>Enter</kbd> alterna o modo janela.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">Ela mira sozinha no inimigo? <span>+</span></button>
+          <div class="faq-a"><p>Não. É uma <strong>mira visual externa</strong> fixa no centro da tela — quem mira é você, com o mouse, como sempre. Ela só garante que a mira esteja sempre no meio perfeito 😄</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q">É grátis? Como baixa? <span>+</span></button>
+          <div class="faq-a"><p>Grátis sim! 🐶 Clique em qualquer botão de download, pegue o <strong>mira externa mta.zip</strong> no MediaFire, extraia, abra e jogue em modo janela.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <a href="#inicio" class="logo">
+      <img class="dog-logo" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=400&auto=format&fit=crop" alt="Zé Caramelo sorrindo">
+      <span class="logo-text">MIRA EXTERNA<small>DO ZÉ CARAMELO 🐶</small></span>
+    </a>
+    <p>Abriu, mirou, jogou! 🎯 Sem apertar botão • Todos os jogos • Modo janela 🪟</p>
+    <div class="footer-links">
+      <a href="#vantagens">Vantagens</a>
+      <a href="#teste">Testar Aqui</a>
+      <a href="#modo-janela">Modo Janela ⚠️</a>
+      <a href="#como-usar">Como Usar</a>
+      <a class="download-btn" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ Download</a>
+    </div>
+    <small>Projeto independente feito por fãs. MTA, GTA, Roblox e outros nomes são marcas de seus respectivos donos, sem afiliação oficial. Fotos: Unsplash. O Zé Caramelo é o melhor cachorro do Brasil 🐶💛</small>
+  </div>
+</footer>
+
+<a class="floating-download download-btn" id="floatingDownload" href="https://www.mediafire.com/file/jbtv87kai7iuliw/mira+externa+mta.zip/file" target="_blank" rel="noopener">⬇ BAIXAR MIRA DO ZÉ 🐶🎯</a>
+
+<div class="toast" id="toast">🎉 Abrindo sua mira no MediaFire... Lembra do modo janela, hein! 🪟🐶</div>
+
+<script src="script.js"></script>
+</body>
+</html>
